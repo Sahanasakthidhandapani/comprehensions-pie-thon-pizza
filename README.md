@@ -58,7 +58,7 @@ comprehensions-pie-thon-pizza/
 | **Technology** | **Purpose** |
 |---|:---:|
 | **HTML5, CSS3, Vanilla JavaScript** | The whole interface | 
-| **[Pyodide](https://pyodide.org)** | Runs real Python in the browser |
+| **Pyodide** | Runs real Python in the browser |
  
 ---
  
