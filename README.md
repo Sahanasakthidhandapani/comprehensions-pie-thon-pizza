@@ -6,7 +6,7 @@
 |---|---|
 | **Topic** | Python Comprehensions (List, Set and Dictionary) |
 | **Audience** | Complete beginners, including young learners |
-| **Live Demo** | [Play it here](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/) |
+| **Live Demo** | [Play it here](https://sahanasakthidhandapani.github.io/comprehensions-pie-thon-pizza/) |
 | **Author** | **Your Name** |
  
 ---
