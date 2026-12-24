@@ -37,7 +37,6 @@ Every chapter has a **short story**, a **tap game**, **real Python you can run**
 - **`print()`:** showing a result on the screen
 - **Comparing:** `==` (equal to), `<` (less than), `>` (greater than)
  
-**Not required:** lists, `for` loops and `if` rules. Chapters 1 to 3 teach them first.
  
 ---
  
