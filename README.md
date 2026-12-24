@@ -65,7 +65,7 @@ comprehensions-pie-thon-pizza/
  
 ### **Option 1: Live Demo**
  
-Visit the [**GitHub Pages link**](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/) to play the project directly.
+Visit the [**GitHub Pages link**](https://sahanasakthidhandapani.github.io/comprehensions-pie-thon-pizza/) to play the project directly.
  
 ### **Option 2: Run Locally**
  
