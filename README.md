@@ -56,10 +56,9 @@ comprehensions-pie-thon-pizza/
 ## 🛠️ Technologies Used
  
 | **Technology** | **Purpose** | **Required?** |
-|---|---|:---:|
-| **HTML5, CSS3, Vanilla JavaScript** | The whole interface | Yes |
-| **[Pyodide](https://pyodide.org)** | Runs real Python in the browser | Yes |
-| **Google Fonts** | Typography only | Optional |
+|---|---|
+| **HTML5, CSS3, Vanilla JavaScript** | The whole interface | 
+| **[Pyodide](https://pyodide.org)** | Runs real Python in the browser |
  
 ---
  
