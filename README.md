@@ -7,7 +7,7 @@
 | **Topic** | Python Comprehensions (List, Set and Dictionary) |
 | **Audience** | Complete beginners, including young learners |
 | **Live Demo** | [Play it here](https://sahanasakthidhandapani.github.io/comprehensions-pie-thon-pizza/) |
-| **Author** | **Sahana Sakthi D** |
+| **Author** | Sahana Sakthi D |
  
 ---
  
